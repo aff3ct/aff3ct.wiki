@@ -1,5 +1,3 @@
-# Compile AFF3CT on Linux
-
 This project use `cmake` in order to generate any type of projects (Makefile, Visual Studio projects, Eclipse projects, etc.).
 
 ## Install cmake
