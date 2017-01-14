@@ -17,7 +17,7 @@ Download and install this file: [https://cmake.org/files/v3.7/cmake-3.7.1-win64-
 
 Next next next... Install!
 
-Launch `Git Bash` (from the Start `Menu -> Git -> Git Bash` link).
+Launch `Git Bash` (from the `Start Menu -> Git -> Git Bash` link).
 Add cmake to the PATH:
 
 	$ echo '#!/bin/bash' >> ~/.bashrc
