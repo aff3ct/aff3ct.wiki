@@ -24,7 +24,7 @@ Add cmake to the PATH:
 	$ echo 'export PATH=$PATH:"C:\Program Files\CMake\bin"' >> ~/.bashrc
 	$ source ~/.bashrc
 
-## Install AFF3CT
+## Compile AFF3CT
 
 	$ cd ~/
 	$ git clone https://github.com/aff3ct/aff3ct.git
