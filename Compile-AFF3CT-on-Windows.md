@@ -1,19 +1,19 @@
 ## Download & install Git
 
-Download and install this file: (https://git-scm.com/download/win)[https://git-scm.com/download/win]
+Download and install this file: [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 Next next next... Install!
 
 ## Download & install MinGW64
 
-Download and install this file: (https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.2.0/threads-posix/seh/x86_64-6.2.0-release-posix-seh-rt_v5-rev1.7z)[https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.2.0/threads-posix/seh/x86_64-6.2.0-release-posix-seh-rt_v5-rev1.7z]
+Download and install this file: [https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.2.0/threads-posix/seh/x86_64-6.2.0-release-posix-seh-rt_v5-rev1.7z](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/6.2.0/threads-posix/seh/x86_64-6.2.0-release-posix-seh-rt_v5-rev1.7z)
 
 Unzip the archive.
-Copy the extracted `mingw64` folder in the `/C/Programs/Git/` folder (erase all the duplicated files).
+Copy the extracted `mingw64` folder in the `C:\Programs\Git\` folder (erase all the duplicated files).
 
 ## Download & install CMake
 
-Download and install this file: (https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi)[https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi]
+Download and install this file: [https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi](https://cmake.org/files/v3.7/cmake-3.7.1-win64-x64.msi)
 
 Next next next... Install!
 
@@ -42,7 +42,7 @@ This last command line (`cmake .. -G"MinGW Makefiles"`) should fail but this is 
 
 ### Install Python 3
 
-Download and install this file: (https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe)[https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe]
+Download and install this file: [https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe](https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe)
 	
 Next next next... Install!
 
