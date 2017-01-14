@@ -36,7 +36,7 @@ There is some specific flags to configure the type of data to use in the simulat
 - `-DPREC_32_BIT`: use 32-bit precision when it is possible (floating-point representation for the LLRs, this is the default when you don't specify any flag),
 - `-DPREC_16_BIT`: use 16-bit precision when it is possble (fixed-point representation for the LLRs),
 - `-DPREC_8_BIT`: use 8-bit precision  when it is possible (fixed-point representation for the LLRs),
-- `-DMULTI_PREC`: build a binary containing all the previous precisions (specific type can be selected at runtime with the `--prec` option).
+- `-DMULTI_PREC`: build a binary containing all the previous precisions (specific type can be selected at runtime with the `-p` option).
 
 Notice that some parts of the code use SIMD (Single Instruction Multiple Data) parallelism and this type of instructions often requires additionnal compiler options to be enabled (specific GNU compiler flags are given):
 
