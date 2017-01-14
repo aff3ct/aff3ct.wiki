@@ -6,5 +6,5 @@
   3. [Specific compilation options](https://github.com/aff3ct/aff3ct/wiki/Specific-compilation-options)
 
 ## Tips
-  1. AFF3CT and Eclipse
+  1. [AFF3CT and Eclipse IDE](https://github.com/aff3ct/aff3ct/wiki/AFF3CT-and-Eclipse-IDE)
   
