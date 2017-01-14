@@ -3,7 +3,7 @@
 ## Compilation 
   1. Compile AFF3CT on Linux
   2. Compile AFF3CT on Windows
-  3. Specific compilation options
+  3. [Specific compilation options](https://github.com/aff3ct/aff3ct/wiki/Specific-compilation-options)
 
 ## Tips
   1. AFF3CT and Eclipse
