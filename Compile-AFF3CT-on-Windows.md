@@ -45,7 +45,7 @@ This last command line (`cmake .. -G"MinGW Makefiles"`) should fail but this is 
 Download and install this file: [https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe](https://repo.continuum.io/archive/Anaconda3-4.2.0-Windows-x86_64.exe)
 	
 Next next next... Install!
-Take care to add `Python` in the `PATH` when installing it.
+Take care to add `Python` to the `PATH` when installing it.
 
 ### Run PyBER
 
