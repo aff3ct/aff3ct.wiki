@@ -8,7 +8,7 @@ Enabling the Intel Math Kernel Librairy (MKL) (used for the AWGN channel):
 
     $ cmake .. -DENABLE_MKL=ON
 
-Enabling the SystemC/TLM standard between the modules (be careful, you have to disable StarPU with `-DENABLE_STARPU=OFF` when you want to use SystemC):
+Enabling the SystemC/TLM standard between the modules:
 
     $ cmake .. -DENABLE_SYSTEMC=ON
 
