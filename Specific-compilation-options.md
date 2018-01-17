@@ -24,7 +24,7 @@ If we want to produce a release binary we have to modify the `CMAKE_BUILD_TYPE:S
 
 We can also add some flags in the `CMAKE_CXX_FLAGS:STRING` variable:
 
-    CMAKE_CXX_FLAGS:STRING=-Wall -march=native -funroll-loops
+    CMAKE_CXX_FLAGS:STRING="-Wall -march=native -funroll-loops"
 
 There is some specific flags to configure the type of data to use in the simulation modules (you have to add those flags in the `CMAKE_CXX_FLAGS:STRING` variable):
 
@@ -48,4 +48,4 @@ Notice that some parts of the code use SIMD (Single Instruction Multiple Data) p
 
 Enable the colors and boldfaces in the shell with the `-DENABLE_COOL_BASH` flag:
 
-    CMAKE_CXX_FLAGS:STRING=-Wall -march=native -funroll-loops -DENABLE_COOL_BASH
+    CMAKE_CXX_FLAGS:STRING="-Wall -march=native -funroll-loops -DENABLE_COOL_BASH"
