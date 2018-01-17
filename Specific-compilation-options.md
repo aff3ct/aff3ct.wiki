@@ -12,7 +12,7 @@ Enabling the SystemC/TLM standard between the modules:
 
     $ cmake .. -DENABLE_SYSTEMC=ON
 
-Enabling MPI (simulations over multiple nodes/computers) for the BFER and BFERI simulations (MPI is not compatible with StarPU and SystemC, be sure to have `-DENABLE_SYSTEMC=OFF` and `-DENABLE_STARPU=OFF`):
+Enabling MPI (simulations over multiple nodes/computers) for the BFER and BFERI simulations:
 
     $ cmake .. -DENABLE_MPI=ON
 
