@@ -29,13 +29,14 @@ Add cmake to the PATH:
 	$ cd ~/
 	$ git clone https://github.com/aff3ct/aff3ct.git
 	$ cd aff3ct
+	$ git submodule update --init --recursive
 	$ mkdir build
 	$ cd build
 	$ cmake .. -G"MinGW Makefiles"
 
 This last command line (`cmake .. -G"MinGW Makefiles"`) should fail but this is not important, go to the next one.
 
-	$ cmake .. -DCMAKE_CXX_COMPILER=g++.exe -DCMAKE_CC_COMPILER=gcc.exe -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-Wall -funroll-loops -DMULTI_PREC -march=native" -DCMAKE_CXX_FLAGS_RELEASE="-Ofast"
+	$ cmake .. -DCMAKE_CXX_COMPILER=g++.exe -DCMAKE_CC_COMPILER=gcc.exe -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-Wall -funroll-loops -DMULTI_PREC -march=native"
 	$ mingw32-make -j2
 
 ## Bonus
